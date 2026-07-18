@@ -1,0 +1,9 @@
+{
+  "name": "decision-superpowers",
+  "description": "Think clearly under pressure: Stoic, strategic (Musashi), and cognitive-science frameworks plus a mental-models gate to pressure-test big decisions before you commit.",
+  "version": "1.0.0",
+  "author": { "name": "Solopreneur Superpowers", "email": "hello@jimchristian.net" },
+  "homepage": "https://solopreneursuperpowers.com",
+  "license": "MIT",
+  "keywords": ["decision-making", "stoicism", "strategy", "mental-models", "productivity"]
+}
