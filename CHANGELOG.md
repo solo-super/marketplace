@@ -3,6 +3,11 @@
 All notable changes to the Solopreneur Superpowers marketplace are documented here.
 Follows [Keep a Changelog](https://keepachangelog.com/); plugins use [Semantic Versioning](https://semver.org/).
 
+## 2026-07-18
+
+### Added
+- **vet-superpowers** 1.0.0 — structured OSINT identity verification for inbound people, companies, and bots (from `osint-profile`; web tooling made portable via built-in `WebSearch`/`WebFetch`).
+
 ## 2026-07-18 — Initial public launch
 
 ### Added

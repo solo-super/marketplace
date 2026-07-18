@@ -1,0 +1,9 @@
+{
+  "name": "vet-superpowers",
+  "description": "Verify who's really in your inbox: run a structured OSINT check on a cold client, partnership pitch, would-be hire, or autonomous bot, and get a sourced verdict — real, inflated, synthetic, or shell.",
+  "version": "1.0.0",
+  "author": { "name": "Solopreneur Superpowers", "email": "hello@jimchristian.net" },
+  "homepage": "https://solopreneursuperpowers.com",
+  "license": "MIT",
+  "keywords": ["osint", "verification", "due-diligence", "trust", "anti-scam", "solopreneur"]
+}

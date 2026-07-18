@@ -21,6 +21,12 @@
       "source": "./plugins/spain-ai-kit",
       "description": "Spain's open government data (BOE, INE, Catastro, AEMET) in your AI assistant.",
       "category": "data"
+    },
+    {
+      "name": "vet-superpowers",
+      "source": "./plugins/vet-superpowers",
+      "description": "Verify who's really in your inbox before you reply, hire, or sign.",
+      "category": "security"
     }
   ]
 }
