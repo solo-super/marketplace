@@ -27,6 +27,12 @@
       "source": "./plugins/vet-superpowers",
       "description": "Verify who's really in your inbox before you reply, hire, or sign.",
       "category": "security"
+    },
+    {
+      "name": "web-superpowers",
+      "source": "./plugins/web-superpowers",
+      "description": "Make your site accessible, findable, and fast — WCAG, SEO/OG/JSON-LD, and Core Web Vitals.",
+      "category": "web"
     }
   ]
 }

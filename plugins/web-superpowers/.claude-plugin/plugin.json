@@ -1,0 +1,9 @@
+{
+  "name": "web-superpowers",
+  "description": "Ship a better website: audit for WCAG accessibility, add SEO/OpenGraph/JSON-LD metadata, and measure Core Web Vitals — then fix what's broken.",
+  "version": "1.0.0",
+  "author": { "name": "Solopreneur Superpowers", "email": "hello@jimchristian.net" },
+  "homepage": "https://solopreneursuperpowers.com",
+  "license": "MIT",
+  "keywords": ["web", "accessibility", "wcag", "seo", "opengraph", "performance", "core-web-vitals"]
+}
