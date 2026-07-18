@@ -1,0 +1,29 @@
+{
+  "name": "spain-ai-kit",
+  "description": "Spain's open government data in your AI assistant: national + regional law (BOE), statistics (INE), land registry (Catastro), and weather/UV/fire/beach forecasts (AEMET).",
+  "version": "0.1.0",
+  "author": { "name": "Solopreneur Superpowers", "email": "hello@jimchristian.net" },
+  "homepage": "https://solopreneursuperpowers.com",
+  "repository": "https://github.com/aplaceforallmystuff/spain-ai-kit",
+  "license": "MIT",
+  "keywords": ["spain", "mcp", "open-data", "boe", "ine", "catastro", "aemet"],
+  "mcpServers": {
+    "spain-boe": {
+      "command": "npx",
+      "args": ["-y", "@spain-ai-kit/boe-mcp-server"]
+    },
+    "spain-ine": {
+      "command": "npx",
+      "args": ["-y", "@spain-ai-kit/ine-mcp-server"]
+    },
+    "spain-catastro": {
+      "command": "npx",
+      "args": ["-y", "@spain-ai-kit/catastro-mcp-server"]
+    },
+    "spain-aemet": {
+      "command": "npx",
+      "args": ["-y", "@spain-ai-kit/aemet-mcp-server"],
+      "env": { "AEMET_API_KEY": "${AEMET_API_KEY}" }
+    }
+  }
+}
