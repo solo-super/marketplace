@@ -33,6 +33,18 @@
       "source": "./plugins/web-superpowers",
       "description": "Make your site accessible, findable, and fast — WCAG, SEO/OG/JSON-LD, and Core Web Vitals.",
       "category": "web"
+    },
+    {
+      "name": "validate-superpowers",
+      "source": "./plugins/validate-superpowers",
+      "description": "Stop building things nobody wants — an 11-gate utility check before you invest effort.",
+      "category": "productivity"
+    },
+    {
+      "name": "framework-superpowers",
+      "source": "./plugins/framework-superpowers",
+      "description": "Run AI projects that land: PAST, SHAPE, and Metric Mandate methodologies.",
+      "category": "productivity"
     }
   ]
 }

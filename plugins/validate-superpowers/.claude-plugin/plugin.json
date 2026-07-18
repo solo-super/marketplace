@@ -1,0 +1,9 @@
+{
+  "name": "validate-superpowers",
+  "description": "Stop building things nobody wants: run an 11-gate utility gauntlet on any idea or feature before you invest real effort, and get a keep / kill / rework verdict with reasons.",
+  "version": "1.0.0",
+  "author": { "name": "Solopreneur Superpowers", "email": "hello@jimchristian.net" },
+  "homepage": "https://solopreneursuperpowers.com",
+  "license": "MIT",
+  "keywords": ["validation", "product", "prioritization", "utility", "decision", "solopreneur"]
+}

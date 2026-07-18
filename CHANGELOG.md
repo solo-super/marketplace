@@ -6,6 +6,8 @@ Follows [Keep a Changelog](https://keepachangelog.com/); plugins use [Semantic V
 ## 2026-07-18
 
 ### Added
+- **framework-superpowers** 1.0.0 — AI-project methodologies: PAST (strategy), SHAPE (pilot→implementation), Metric Mandate (measurable goals).
+- **validate-superpowers** 1.0.0 — 11-gate "Really Effing Useful" utility gauntlet to validate ideas before building (from `claude-rfu-audit`).
 - **web-superpowers** 1.0.0 — WCAG accessibility audit, SEO/OpenGraph/JSON-LD metadata, and Core Web Vitals (a11y-audit + seo-preflight + web-perf; `web-perf` needs the Chrome DevTools MCP).
 - **vet-superpowers** 1.0.0 — structured OSINT identity verification for inbound people, companies, and bots (from `osint-profile`; web tooling made portable via built-in `WebSearch`/`WebFetch`).
 

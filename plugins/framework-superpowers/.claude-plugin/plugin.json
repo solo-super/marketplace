@@ -1,0 +1,9 @@
+{
+  "name": "framework-superpowers",
+  "description": "Run AI projects that actually land: three methodologies — PAST (strategic clarity), SHAPE (pilot to implementation), and Metric Mandate (measurable goals) — to scope, plan, and de-risk AI work.",
+  "version": "1.0.0",
+  "author": { "name": "Solopreneur Superpowers", "email": "hello@jimchristian.net" },
+  "homepage": "https://solopreneursuperpowers.com",
+  "license": "MIT",
+  "keywords": ["ai-strategy", "framework", "methodology", "planning", "adoption", "solopreneur"]
+}
