@@ -1,0 +1,36 @@
+{
+  "manifest_version": "0.3",
+  "name": "spain-catastro",
+  "display_name": "Spain AI Kit — Catastro (Land Registry)",
+  "version": "0.1.2",
+  "description": "Spanish land registry (Catastro) — address, cadastral reference and property lookups.",
+  "author": {
+    "name": "Solopreneur Superpowers",
+    "url": "https://solopreneursuperpowers.com"
+  },
+  "license": "MIT",
+  "homepage": "https://solopreneursuperpowers.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aplaceforallmystuff/spain-ai-kit"
+  },
+  "keywords": [
+    "spain",
+    "catastro",
+    "land-registry",
+    "property",
+    "mcp",
+    "open-data"
+  ],
+  "server": {
+    "type": "node",
+    "mcp_config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@spain-ai-kit/catastro-mcp-server"
+      ]
+    },
+    "entry_point": "server/index.js"
+  }
+}

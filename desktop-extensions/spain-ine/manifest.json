@@ -1,0 +1,35 @@
+{
+  "manifest_version": "0.3",
+  "name": "spain-ine",
+  "display_name": "Spain AI Kit — INE (Statistics)",
+  "version": "0.1.1",
+  "description": "Spanish official statistics from INE — demographics, economics, employment, housing and tourism.",
+  "author": {
+    "name": "Solopreneur Superpowers",
+    "url": "https://solopreneursuperpowers.com"
+  },
+  "license": "MIT",
+  "homepage": "https://solopreneursuperpowers.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aplaceforallmystuff/spain-ai-kit"
+  },
+  "keywords": [
+    "spain",
+    "statistics",
+    "ine",
+    "mcp",
+    "open-data"
+  ],
+  "server": {
+    "type": "node",
+    "mcp_config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@spain-ai-kit/ine-mcp-server"
+      ]
+    },
+    "entry_point": "server/index.js"
+  }
+}

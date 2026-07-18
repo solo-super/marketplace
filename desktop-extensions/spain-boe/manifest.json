@@ -1,0 +1,35 @@
+{
+  "manifest_version": "0.3",
+  "name": "spain-boe",
+  "display_name": "Spain AI Kit — BOE (Law)",
+  "version": "0.1.1",
+  "description": "Spanish national and regional legislation and the daily BOE gazette, queryable from Claude.",
+  "author": {
+    "name": "Solopreneur Superpowers",
+    "url": "https://solopreneursuperpowers.com"
+  },
+  "license": "MIT",
+  "homepage": "https://solopreneursuperpowers.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aplaceforallmystuff/spain-ai-kit"
+  },
+  "keywords": [
+    "spain",
+    "law",
+    "boe",
+    "mcp",
+    "open-data"
+  ],
+  "server": {
+    "type": "node",
+    "mcp_config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@spain-ai-kit/boe-mcp-server"
+      ]
+    },
+    "entry_point": "server/index.js"
+  }
+}

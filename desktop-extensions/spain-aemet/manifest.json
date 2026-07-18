@@ -1,0 +1,47 @@
+{
+  "manifest_version": "0.3",
+  "name": "spain-aemet",
+  "display_name": "Spain AI Kit — AEMET (Weather)",
+  "version": "0.1.2",
+  "description": "Spanish weather, UV, fire-risk and beach forecasts from AEMET. Requires a free AEMET API key.",
+  "author": {
+    "name": "Solopreneur Superpowers",
+    "url": "https://solopreneursuperpowers.com"
+  },
+  "license": "MIT",
+  "homepage": "https://solopreneursuperpowers.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aplaceforallmystuff/spain-ai-kit"
+  },
+  "keywords": [
+    "spain",
+    "weather",
+    "aemet",
+    "mcp",
+    "open-data"
+  ],
+  "user_config": {
+    "aemet_api_key": {
+      "type": "string",
+      "title": "AEMET API key",
+      "description": "Free key for Spanish weather data. Request one at https://opendata.aemet.es/centrodedescargas/altaUsuario (arrives by email).",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "server": {
+    "type": "node",
+    "mcp_config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@spain-ai-kit/aemet-mcp-server"
+      ],
+      "env": {
+        "AEMET_API_KEY": "${user_config.aemet_api_key}"
+      }
+    },
+    "entry_point": "server/index.js"
+  }
+}
