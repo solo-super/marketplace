@@ -128,6 +128,8 @@ solo-super-marketplace/
 
 ## 7. Roadmap
 
+**Target: ALL phases go live TODAY (Sat 18 Jul 2026) — full multi-surface launch (Jim, 2026-07-18).**
+
 **Phase 1 — Claude Code marketplace v1** ✅ BUILT (this spec)
 - 3 white-labelled plugins + `marketplace.json`, validated, committed. Awaiting push approval.
 - **Pre-push gate:** best-practices research check + repo audit against Anthropic's official plugin/marketplace
@@ -143,20 +145,23 @@ solo-super-marketplace/
 
 **Phase 4 — Share with Valencia Nomads** 🎯 this weekend (needs Phases 1–3)
 
-**Phase 5 — Claude Desktop / Claude.ai distribution** (after the weekend)
-- Offer the same value beyond Claude Code:
-  - `voice-superpowers` + `decision-superpowers` skills → **Agent Skills** for Claude Desktop / Claude.ai.
-  - `spain-ai-kit` MCP servers → already usable via Claude Desktop `mcpServers` config; package as a one-click
-    **Desktop Extension bundle** (format under verification — `.dxt` vs `.mcpb`).
-  - Slash commands are Claude-Code-only; the underlying skills carry the value on Desktop, so no real loss.
-- Exact mid-2026 mechanisms being verified; a Phase 5 sub-plan follows the verification.
+**Phase 5 — Claude Desktop / Claude.ai distribution** (TODAY — mechanisms verified 2026-07-18)
+Verified: the **same marketplace repo reaches Claude Desktop** (Chat / Cowork / Code tabs).
+- **voice-superpowers + decision-superpowers** — ✅ already covered, no extra build. In the Desktop app:
+  **Customize → Plugins → "+" → Add from a repository → `solo-super/marketplace`**, then install. The plugins'
+  SKILLS run in Chat, Cowork and Code. (Slash commands are Code-tab only; the skills carry the value in Chat.)
+- **spain-ai-kit** — the plugin works in Desktop **Code/Cowork**. For the **Chat** tab (plugin-MCP doesn't surface
+  there), ship the 4 servers as one-click **`.mcpb` Desktop Extensions** (`npm i -g @anthropic-ai/mcpb` →
+  `mcpb init` → `mcpb pack` per server). The manual `claude_desktop_config.json` `mcpServers` snippet
+  (in spain-ai-kit's own README) covers power users meanwhile. → **today's remaining build item.**
+- Optional: per-skill Agent Skills `.zip`s for Customize → Skills → Upload (Pro/Max/Team/Enterprise, code exec on).
 
 **Later (v2)** — `vet-superpowers`, `claude-code-superpowers`; graduate individual plugins to their own repos;
 adopt GitHub Team if enforced org rulesets are wanted.
 
 ## 8. Open items (need a quick answer, non-blocking to start)
 - **Contact email** — RESOLVED: using `hello@jimchristian.net` (known-good). Swap to `hello@solopreneursuperpowers.com` later if that inbox goes live.
-- **AEMET** — RESOLVED (Jim, 2026-07-18): **never bundle a key.** README gives instructions to obtain a free key and wire it via the `AEMET_API_KEY` env var. BOE/INE/Catastro need no key. Implemented in Task 4.
+- **AEMET** — RESOLVED (Jim, 2026-07-18): **never bundle a key.** Collected via plugin `userConfig` (`sensitive: true`, stored in the OS keychain) and injected as `${user_config.aemet_api_key}` — prompted at enable time, no shell export needed. BOE/INE/Catastro need no key. (Upgraded from env-var approach during the best-practices audit.)
 - **Repo name** — RESOLVED: `marketplace` (add via `solo-super/marketplace`).
 
 ## 9. Deferred to v2 (explicitly out of scope for the weekend)
