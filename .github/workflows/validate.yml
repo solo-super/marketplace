@@ -1,0 +1,29 @@
+name: validate
+on: [push, pull_request]
+
+jobs:
+  manifests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: JSON manifests parse
+        run: |
+          for f in .claude-plugin/marketplace.json plugins/*/.claude-plugin/plugin.json; do
+            echo "checking $f"
+            jq empty "$f"
+          done
+
+      - name: Names are kebab-case
+        run: |
+          jq -r '.name' .claude-plugin/marketplace.json | grep -Eq '^[a-z0-9-]+$' \
+            || { echo "marketplace name not kebab-case"; exit 1; }
+          for f in plugins/*/.claude-plugin/plugin.json; do
+            n=$(jq -r '.name' "$f")
+            echo "$n" | grep -Eq '^[a-z0-9-]+$' || { echo "plugin name '$n' not kebab-case"; exit 1; }
+          done
+
+      - name: No secrets committed
+        run: |
+          ! grep -rniE 'sk-[a-z0-9]{16}|ghp_[a-z0-9]{20}|tskey-|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----' \
+            plugins .claude-plugin README.md

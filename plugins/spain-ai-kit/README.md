@@ -25,13 +25,9 @@ Installing registers four MCP servers (run on demand via `npx`, so they auto-upd
 `spain-boe`, `spain-ine`, and `spain-catastro` work out of the box with **no key**. Only `spain-aemet` needs one — it's free:
 
 1. Request a key at **https://opendata.aemet.es/centrodedescargas/altaUsuario** (arrives by email).
-2. Set it in your environment before launching Claude Code:
-   ```bash
-   export AEMET_API_KEY="your-key-here"
-   ```
-   (Add that line to your `~/.zshrc` / `~/.bashrc` to make it permanent.)
+2. When you install/enable this plugin, Claude Code prompts you for your **AEMET API key** — paste it there. It's stored securely in your OS keychain (never written to a file), and you can leave it blank to skip AEMET.
 
-The plugin reads `AEMET_API_KEY` from your environment. Without it, the other three servers still work — only AEMET's weather tools stay idle.
+Without a key, `spain-boe`, `spain-ine`, and `spain-catastro` still work — only AEMET's weather tools stay idle. To set or change the key later, reconfigure the plugin via `/plugin`.
 
 ## Requirements
 

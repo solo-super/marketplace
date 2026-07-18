@@ -7,6 +7,14 @@
   "repository": "https://github.com/aplaceforallmystuff/spain-ai-kit",
   "license": "MIT",
   "keywords": ["spain", "mcp", "open-data", "boe", "ine", "catastro", "aemet"],
+  "userConfig": {
+    "aemet_api_key": {
+      "type": "string",
+      "title": "AEMET API key (optional)",
+      "description": "Free key for Spanish weather, UV, fire-risk and beach data. Request one at https://opendata.aemet.es/centrodedescargas/altaUsuario. Leave blank to skip AEMET — BOE, INE and Catastro work without it.",
+      "sensitive": true
+    }
+  },
   "mcpServers": {
     "spain-boe": {
       "command": "npx",
@@ -23,7 +31,7 @@
     "spain-aemet": {
       "command": "npx",
       "args": ["-y", "@spain-ai-kit/aemet-mcp-server"],
-      "env": { "AEMET_API_KEY": "${AEMET_API_KEY}" }
+      "env": { "AEMET_API_KEY": "${user_config.aemet_api_key}" }
     }
   }
 }
