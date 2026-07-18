@@ -1311,7 +1311,7 @@ With over 30 years in technology consulting and digital transformation, Jim has 
 
 This curiosity-driven approach led to the development of the PAST and SHAPE frameworks featured in this guide—systematic methodologies now used by organizations worldwide to turn scattered AI experiments into sustainable competitive advantages.
 
-Jim is the author of Signal Over Noise, a weekly newsletter serving professionals who need practical AI implementation guidance without the hype.
+Jim builds Solopreneur Superpowers — practical AI tooling for people who run their own show.
 
 Based in Valencia, Spain, Jim works with clients globally, bringing three decades of implementation experience to organizations ready to move from AI experimentation to systematic advantage.
 
