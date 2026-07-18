@@ -136,10 +136,9 @@ solo-super-marketplace/
 6. **Share** with Valencia Nomads.
 
 ## 8. Open items (need a quick answer, non-blocking to start)
-- **Contact email** for marketplace/plugin `owner`/`author`: `hello@solopreneursuperpowers.com` (does the
-  inbox exist?) vs `hello@jimchristian.net` (known-good, used on cheaters-generator). **Default: jimchristian.net until SS inbox confirmed.**
-- **AEMET** — bundle in `spain-ai-kit` with a key note, or ship it disabled-by-default? **Default: include, documented, key-gated.**
-- **Repo name** — `marketplace` (default) vs `superpowers`.
+- **Contact email** — RESOLVED: using `hello@jimchristian.net` (known-good). Swap to `hello@solopreneursuperpowers.com` later if that inbox goes live.
+- **AEMET** — RESOLVED (Jim, 2026-07-18): **never bundle a key.** README gives instructions to obtain a free key and wire it via the `AEMET_API_KEY` env var. BOE/INE/Catastro need no key. Implemented in Task 4.
+- **Repo name** — RESOLVED: `marketplace` (add via `solo-super/marketplace`).
 
 ## 9. Deferred to v2 (explicitly out of scope for the weekend)
 - `vet-superpowers` (`osint-profile`) — strong, but not selected for v1.
