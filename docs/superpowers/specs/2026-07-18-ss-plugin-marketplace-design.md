@@ -126,14 +126,33 @@ solo-super-marketplace/
 - Local smoke test: `/plugin marketplace add ./` then `/plugin install voice-superpowers@solo-super`,
   confirm a skill/command fires and (for spain) MCP servers register.
 
-## 7. Sequencing to the weekend (workstreams)
-1. **Build marketplace v1** (this spec) — the critical path.
-2. **White-labelling** — folded into build.
-3. **Fill out org** — org profile README (`solo-super/.github`), description, URL, pin `marketplace` repo.
-4. **Org policies (quick wins only)** — require 2FA, sane member/base permissions. *Rulesets need GitHub Team
-   (org is free) — skip enforced rulesets for now; not a blocker.*
-5. **Website page** — on solopreneursuperpowers.com: what the marketplace is, the 3 plugins, `/plugin marketplace add solo-super/marketplace`, AEMET-key note. (After #1.)
-6. **Share** with Valencia Nomads.
+## 7. Roadmap
+
+**Phase 1 — Claude Code marketplace v1** ✅ BUILT (this spec)
+- 3 white-labelled plugins + `marketplace.json`, validated, committed. Awaiting push approval.
+- **Pre-push gate:** best-practices research check + repo audit against Anthropic's official plugin/marketplace
+  guidance → fix gaps → then create public `solo-super/marketplace` + push.
+
+**Phase 2 — GitHub org fill-out** (weekend-critical, right after push)
+- Org profile README (`solo-super/.github` → `profile/README.md`), org description, URL, pin `marketplace` repo.
+- Upload org avatar (`brand/org-avatar-lockup-1024.png`) — manual, GitHub web UI (Settings → General → Profile picture).
+- Policy quick-wins: require 2FA, sane base/member permissions. *(Enforced org rulesets need GitHub Team — deferred.)*
+
+**Phase 3 — Website marketplace page** (weekend-critical)
+- Page on solopreneursuperpowers.com: what the marketplace is, the 3 plugins, `/plugin marketplace add solo-super/marketplace`, AEMET-key note. (After Phase 1.)
+
+**Phase 4 — Share with Valencia Nomads** 🎯 this weekend (needs Phases 1–3)
+
+**Phase 5 — Claude Desktop / Claude.ai distribution** (after the weekend)
+- Offer the same value beyond Claude Code:
+  - `voice-superpowers` + `decision-superpowers` skills → **Agent Skills** for Claude Desktop / Claude.ai.
+  - `spain-ai-kit` MCP servers → already usable via Claude Desktop `mcpServers` config; package as a one-click
+    **Desktop Extension bundle** (format under verification — `.dxt` vs `.mcpb`).
+  - Slash commands are Claude-Code-only; the underlying skills carry the value on Desktop, so no real loss.
+- Exact mid-2026 mechanisms being verified; a Phase 5 sub-plan follows the verification.
+
+**Later (v2)** — `vet-superpowers`, `claude-code-superpowers`; graduate individual plugins to their own repos;
+adopt GitHub Team if enforced org rulesets are wanted.
 
 ## 8. Open items (need a quick answer, non-blocking to start)
 - **Contact email** — RESOLVED: using `hello@jimchristian.net` (known-good). Swap to `hello@solopreneursuperpowers.com` later if that inbox goes live.
