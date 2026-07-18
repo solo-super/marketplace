@@ -1,0 +1,32 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "solo-super",
+  "description": "Practical Claude Code superpowers for solopreneurs — write in your own voice, decide with clear frameworks, and tap Spain's open government data.",
+  "owner": { "name": "Solopreneur Superpowers", "email": "hello@jimchristian.net" },
+  "plugins": [
+    {
+      "name": "voice-superpowers",
+      "source": "./plugins/voice-superpowers",
+      "description": "Write in your own voice and kill AI slop.",
+      "version": "1.0.0",
+      "category": "writing",
+      "author": { "name": "Solopreneur Superpowers" }
+    },
+    {
+      "name": "decision-superpowers",
+      "source": "./plugins/decision-superpowers",
+      "description": "Think clearly under pressure with proven frameworks.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "author": { "name": "Solopreneur Superpowers" }
+    },
+    {
+      "name": "spain-ai-kit",
+      "source": "./plugins/spain-ai-kit",
+      "description": "Spain's open government data (BOE, INE, Catastro, AEMET) in your AI assistant.",
+      "version": "0.1.0",
+      "category": "data",
+      "author": { "name": "Solopreneur Superpowers" }
+    }
+  ]
+}
