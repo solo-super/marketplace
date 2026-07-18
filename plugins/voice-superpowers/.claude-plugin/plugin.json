@@ -1,0 +1,9 @@
+{
+  "name": "voice-superpowers",
+  "description": "Write in your own voice and kill AI slop: build a portable voice profile, edit any draft to match it, and audit for AI tells before you publish.",
+  "version": "1.0.0",
+  "author": { "name": "Solopreneur Superpowers", "email": "hello@jimchristian.net" },
+  "homepage": "https://solopreneursuperpowers.com",
+  "license": "MIT",
+  "keywords": ["writing", "voice", "anti-slop", "editing", "content"]
+}
